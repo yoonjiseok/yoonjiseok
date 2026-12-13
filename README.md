@@ -5,7 +5,7 @@
 </div>
 
 ## 🌱 About Me
-
+### https://yoonjiseok.github.io/portfolio/
 Junior Back-End Developer & MLOps Engineer
 
 끊임없이 배우는 개발자입니다!
